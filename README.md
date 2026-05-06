@@ -59,6 +59,3 @@ Bar keeps total intraday P/L fixed on the left and cycles through three stock
 lines at a time on the right. Total intraday P/L is based on
 `price change x shares`.
 
-This global Touch Bar mode follows the same general approach as LyricsX and uses
-macOS private Touch Bar APIs. It is intended for personal use, may break after a
-macOS update, and is not suitable for Mac App Store distribution.
