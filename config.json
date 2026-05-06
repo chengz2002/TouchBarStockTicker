@@ -1,0 +1,9 @@
+{
+  "holdings": [
+    { "symbol": "600519", "shares": 100 },
+    { "symbol": "300454", "shares": 100 }
+  ],
+  "refreshInterval": 20,
+  "scrollSpeed": 42,
+  "displayInterval": 3
+}
